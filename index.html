@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>VAGenus — VAG Coding, Service &amp; Genuine Parts</title>
+  <meta name="description" content="VAGenus is a specialist for Volkswagen Group vehicles: ECU coding and programming, feature activation, DSG and engine maintenance, and genuine OEM spare parts for VW, Audi, SEAT, CUPRA, Škoda and Porsche." />
+  <meta name="theme-color" content="#060609" />
+  <meta property="og:title" content="VAGenus — Precision. Performance. Perfection." />
+  <meta property="og:description" content="Coding, maintenance and genuine parts for VW, Audi, SEAT, CUPRA, Škoda and Porsche. Book in minutes via WhatsApp." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='9' fill='%23060609'/%3E%3Cpath d='M11 12l9 16 9-16' fill='none' stroke='%23a78bfa' stroke-width='3' stroke-linejoin='round'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Michroma&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"AutoRepair","name":"VAGenus","slogan":"Precision. Performance. Perfection.",
+   "description":"Specialist coding, maintenance and genuine parts for Volkswagen Group vehicles.",
+   "brand":["Volkswagen","Audi","SEAT","CUPRA","Škoda","Porsche"]}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="header">
+    <div class="container">
+      <a href="#/" class="logo" aria-label="VAGenus home" id="logo"></a>
+      <nav class="nav" aria-label="Main">
+        <a href="#/" data-nav="home">Home</a>
+        <a href="#/services?tab=coding" data-nav="coding">Coding</a>
+        <a href="#/services?tab=maintenance" data-nav="maintenance">Maintenance</a>
+        <a href="#/parts" data-nav="parts">Parts</a>
+        <a href="#/requests" data-nav="requests">My Requests</a>
+      </nav>
+      <div class="header-actions">
+        <button class="btn btn-sm hide-sm" id="myCarBtn" type="button"></button>
+        <button class="btn btn-icon cart-btn" id="cartBtn" type="button" aria-label="Open parts order">
+          <span id="cartIco"></span><span class="cart-count" id="cartCount" hidden>0</span>
+        </button>
+        <a href="#/book" class="btn btn-primary btn-sm hide-sm">Book now</a>
+        <button class="btn btn-icon menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav"></button>
+      </div>
+    </div>
+  </header>
+  <nav class="mobile-nav" id="mobileNav" aria-label="Mobile">
+    <a href="#/">Home</a>
+    <a href="#/services?tab=coding">Coding &amp; Programming</a>
+    <a href="#/services?tab=maintenance">Maintenance &amp; Services</a>
+    <a href="#/parts">Spare Parts</a>
+    <a href="#/requests">My Requests</a>
+    <a href="#/book" class="btn btn-primary" style="margin-top:18px">Book a Service</a>
+  </nav>
+
+  <main id="main" tabindex="-1">
+    <div class="loader"><i></i></div>
+    <noscript>
+      <div class="container section">
+        <h1>VAGenus</h1>
+        <p>Coding, maintenance and genuine parts for Volkswagen Group vehicles. Please enable JavaScript to book online.</p>
+      </div>
+    </noscript>
+  </main>
+
+  <footer class="footer" id="footer"></footer>
+
+  <button class="fab-wa" id="fabWa" type="button" aria-label="Chat with VAGenus on WhatsApp"></button>
+
+  <div class="scrim" id="scrim"></div>
+  <aside class="drawer" id="cartDrawer" aria-label="Parts order" aria-hidden="true"></aside>
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-hidden="true"></div>
+  <div class="toasts" id="toasts" aria-live="polite"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/icons.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
